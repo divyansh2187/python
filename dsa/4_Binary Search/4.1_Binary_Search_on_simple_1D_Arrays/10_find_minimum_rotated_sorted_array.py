@@ -47,7 +47,7 @@
 # candidate, and discard that portion. I repeat until the range is
 # sorted.
 #
-# Memory trick:
+# Memory trick...............:
 # Sorted range -> take arr[low].
 # Otherwise compare arr[mid] with arr[high].
 #
